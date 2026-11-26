@@ -1,0 +1,31 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cloned FaceFusion & AI Models (never push large binaries to GitHub)
+facefusion/
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Media / Output files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+output/
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
